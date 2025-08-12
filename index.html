@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Services Landing Page</title>
+    <!-- reCAPTCHA v3 - Replace with your actual site key -->
+    <script>
+      // Load reCAPTCHA dynamically with environment variable
+      window.addEventListener('DOMContentLoaded', function() {
+        // This is a placeholder - you'll need to replace this with your actual site key
+        // or implement a way to inject the environment variable into the HTML
+        const script = document.createElement('script');
+        script.src = 'https://www.google.com/recaptcha/api.js?render=6Lcwu6MrAAAAAGzJX-r769xyeQ4jS23JuSCT50pz';
+        document.head.appendChild(script);
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
